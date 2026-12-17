@@ -1,0 +1,11 @@
+AI Tresor MCP bridge (ai-tresor-mcp)
+Copyright 2026 Motodigitalguru / AI Tresor
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+"AI Tresor" and the AI Tresor logo are trademarks of their owner. The license
+for this source code does not grant permission to use these names or logos,
+except as required to describe the origin of the software (Apache-2.0, §6).
+
+The AI Tresor desktop app that this bridge talks to is proprietary software and
+is not covered by this license. Get it at https://ai-tresor.com.

@@ -1,0 +1,6 @@
+/dist/
+/ai-tresor-mcp
+/ai-tresor-mcp.exe
+*.mcpb
+.DS_Store
+key.pem

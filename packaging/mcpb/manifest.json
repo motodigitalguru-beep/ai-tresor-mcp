@@ -1,0 +1,51 @@
+{
+  "manifest_version": "0.3",
+  "name": "ai-tresor",
+  "display_name": "AI Tresor",
+  "version": "__VERSION__",
+  "description": "Stop AI agents from leaking API keys & SSH passwords. A human approves each use.",
+  "long_description": "Connects your AI client to the AI Tresor desktop app on your computer. When a task needs a login, API key, 2FA code or credential file, the agent requests access with a concrete purpose. You approve it on a card in the desktop app, and the app inserts the secret itself. The agent only receives the result, never the password, API key or 2FA seed. Requires the AI Tresor desktop app (https://ai-tresor.com), running and unlocked.",
+  "author": {
+    "name": "AI Tresor",
+    "email": "kontakt@ai-tresor.com",
+    "url": "https://ai-tresor.com"
+  },
+  "homepage": "https://ai-tresor.com",
+  "documentation": "https://github.com/motodigitalguru-beep/ai-tresor-mcp#readme",
+  "support": "https://github.com/motodigitalguru-beep/ai-tresor-mcp/issues",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/motodigitalguru-beep/ai-tresor-mcp"
+  },
+  "license": "Apache-2.0",
+  "icon": "icon.png",
+  "keywords": ["credentials", "secrets", "approval", "password manager", "human in the loop", "2fa", "security"],
+  "privacy_policies": ["https://ai-tresor.com/datenschutz"],
+  "server": {
+    "type": "binary",
+    "entry_point": "server/darwin/ai-tresor-mcp",
+    "mcp_config": {
+      "command": "${__dirname}/server/darwin/ai-tresor-mcp",
+      "args": [],
+      "env": {},
+      "platform_overrides": {
+        "win32": {
+          "command": "${__dirname}/server/windows/ai-tresor-mcp.exe"
+        }
+      }
+    }
+  },
+  "tools": [
+    {"name": "zugaenge_auflisten", "description": "List the credentials in AI Tresor (ID, project, type, name), never values."},
+    {"name": "zugang_anfragen", "description": "Request access to a credential; a human approves it in the desktop app."},
+    {"name": "anfrage_status", "description": "Check whether an approval request has been decided."},
+    {"name": "offene_anfragen", "description": "Show approval requests that are still open."},
+    {"name": "handlung_ausfuehren", "description": "Run an approved HTTP request; the app inserts the secret, the agent gets the response."},
+    {"name": "befehl_mit_zugang", "description": "Run an approved local command that receives the secret; output comes back redacted."},
+    {"name": "zwei_faktor_code", "description": "Get the current 2FA code after approval, never the seed."},
+    {"name": "anhang_anfragen", "description": "Get an attachment as a private copy that is deleted after 15 minutes."}
+  ],
+  "compatibility": {
+    "platforms": ["darwin", "win32"]
+  }
+}
