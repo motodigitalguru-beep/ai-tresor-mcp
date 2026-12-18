@@ -6,7 +6,7 @@
 
 Credential access for AI agents with human approval. The agent never sees a password.
 
-[Deutsch](README.de.md) · [Website](https://ai-tresor.com) · [Security](SECURITY.md)
+[Deutsch](README.de.md) · [Website](https://ai-tresor.com/en/mcp) · [Security](SECURITY.md)
 
 `ai-tresor-mcp` is the open-source MCP server that connects AI clients such as
 Claude, Cursor, Codex, ChatGPT desktop and VS Code to the
