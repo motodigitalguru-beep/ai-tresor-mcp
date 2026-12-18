@@ -3,7 +3,7 @@
   "name": "com.ai-tresor/mcp",
   "title": "AI Tresor",
   "description": "Stop AI agents from leaking API keys & SSH passwords. A human approves each use.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://ai-tresor.com",
   "repository": {
     "url": "https://github.com/motodigitalguru-beep/ai-tresor-mcp",
@@ -12,9 +12,9 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/motodigitalguru-beep/ai-tresor-mcp/releases/download/v0.1.0/ai-tresor-mcp-0.1.0.mcpb",
-      "version": "0.1.0",
-      "fileSha256": "51fe31aa881adec48ebc35311097195e1f3aa6a7db020af6b88fa37563a7ab38",
+      "identifier": "https://github.com/motodigitalguru-beep/ai-tresor-mcp/releases/download/v0.1.1/ai-tresor-mcp-0.1.1.mcpb",
+      "version": "0.1.1",
+      "fileSha256": "459da1a4a2d9075c2b66bad3b6efb4931669b19ef30f25fa2eb05da5b5382545",
       "transport": {
         "type": "stdio"
       }
