@@ -2,6 +2,8 @@
 
 <!-- mcp-name: com.ai-tresor/mcp -->
 
+[![ai-tresor-mcp MCP server](https://glama.ai/mcp/servers/motodigitalguru-beep/ai-tresor-mcp/badges/score.svg)](https://glama.ai/mcp/servers/motodigitalguru-beep/ai-tresor-mcp)
+
 **Prevent AI agents from leaking API keys & SSH passwords.**
 
 Credential access for AI agents with human approval. The agent never sees a password.
@@ -150,6 +152,13 @@ command = "ai-tresor-mcp"
 Ask your agent: *"Which approval requests are open in AI Tresor?"* It should call
 `offene_anfragen`. Then: *"List my credentials in AI Tresor."* If the app is not
 running, the answer is `app_nicht_erreichbar`: start and unlock the app.
+
+## Try it on Glama
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/motodigitalguru-beep/ai-tresor-mcp).
+There you can browse its tools and quality score, and inspect it with the
+[MCP Inspector](https://glama.ai/mcp/inspector). Actual approvals still need
+the AI Tresor desktop app on your computer.
 
 ## Rules for agents
 
