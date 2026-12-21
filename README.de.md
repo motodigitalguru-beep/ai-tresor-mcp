@@ -1,5 +1,8 @@
 # AI Tresor – MCP-Brücke
 
+[![ai-tresor-mcp MCP server](https://glama.ai/mcp/servers/motodigitalguru-beep/ai-tresor-mcp/badges/score.svg)](https://glama.ai/mcp/servers/motodigitalguru-beep/ai-tresor-mcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/motodigitalguru-beep/ai-tresor-mcp)
+
 **Verhindert, dass KI-Agenten API-Schlüssel und SSH-Passwörter ausplaudern.**
 
 Zugänge für KI-Agenten mit Freigabe durch den Menschen. Der Agent sieht nie ein Passwort.

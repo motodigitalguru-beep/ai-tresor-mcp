@@ -3,6 +3,7 @@
 <!-- mcp-name: com.ai-tresor/mcp -->
 
 [![ai-tresor-mcp MCP server](https://glama.ai/mcp/servers/motodigitalguru-beep/ai-tresor-mcp/badges/score.svg)](https://glama.ai/mcp/servers/motodigitalguru-beep/ai-tresor-mcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/motodigitalguru-beep/ai-tresor-mcp)
 
 **Prevent AI agents from leaking API keys & SSH passwords.**
 
