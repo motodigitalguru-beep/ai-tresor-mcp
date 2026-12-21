@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/motodigitalguru-beep/ai-tresor-mcp/blob/main/SECURITY.md
+    about: Please report security problems privately.
+  - name: Questions about the AI Tresor app or licenses
+    url: https://ai-tresor.com/en/mcp
+    about: Setup guide and contact for the desktop app.

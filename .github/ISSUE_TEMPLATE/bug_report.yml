@@ -1,0 +1,46 @@
+name: Bug report
+description: Something in the MCP bridge does not work as described.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Security problem?** Do not report it here. Write to kontakt@ai-tresor.com (see SECURITY.md).
+        Never paste passwords, keys, tokens or request files with sealed values into an issue.
+  - type: input
+    id: version
+    attributes:
+      label: Bridge version
+      description: Output of `ai-tresor-mcp --version`, or "ki-tresor mcp from app version X".
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [macOS, Windows, Linux]
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: MCP client
+      placeholder: Claude Desktop 1.x, Cursor 2.x, Codex CLI …
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: 1. Ask the agent … 2. Approve … 3. …
+  - type: textarea
+    id: output
+    attributes:
+      label: Tool response (redact anything sensitive)
+      render: json

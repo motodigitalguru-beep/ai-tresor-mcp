@@ -4,7 +4,7 @@
 
 Zugänge für KI-Agenten mit Freigabe durch den Menschen. Der Agent sieht nie ein Passwort.
 
-[English](README.md) · [Website](https://ai-tresor.com) · [Sicherheit](SECURITY.md) · [Demo-Video](https://youtu.be/wsrAK5Z9c_M)
+[English](README.md) · [Website](https://ai-tresor.com) · [Sicherheit](SECURITY.md) · [Bedrohungsmodell (EN)](docs/THREAT_MODEL.md) · [Architektur (EN)](docs/ARCHITECTURE.md) · [Roadmap (EN)](ROADMAP.md) · [Demo-Video](https://youtu.be/wsrAK5Z9c_M)
 
 `ai-tresor-mcp` ist der quelloffene MCP-Server, der KI-Programme wie Claude,
 Cursor, Codex, ChatGPT Desktop und VS Code mit der Desktop-App

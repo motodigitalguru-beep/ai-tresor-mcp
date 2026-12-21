@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest an improvement to the bridge or a client integration.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The task, not the solution. Which agent, which kind of credential?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+  - type: checkboxes
+    id: rule
+    attributes:
+      label: Ground rule
+      options:
+        - label: I understand the agent must never receive the secret itself.
+          required: true

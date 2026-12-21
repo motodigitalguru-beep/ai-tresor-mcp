@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Docs: architecture diagrams, threat model, roadmap, contributing guide, issue and pull request templates. No code changes.
+
 ## 0.1.1
 
 - Correct AI Tresor icon in the MCP bundle and repository (0.1.0 shipped a placeholder icon). No code changes.
