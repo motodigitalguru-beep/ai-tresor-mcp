@@ -9,6 +9,9 @@ Zugänge für KI-Agenten mit Freigabe durch den Menschen. Der Agent sieht nie ei
 
 [English](README.md) · [Website](https://ai-tresor.com) · [Sicherheit](SECURITY.md) · [Bedrohungsmodell (EN)](docs/THREAT_MODEL.md) · [Architektur (EN)](docs/ARCHITECTURE.md) · [Roadmap (EN)](ROADMAP.md) · [Demo-Video](https://youtu.be/wsrAK5Z9c_M)
 
+<p align="center"><img src="assets/approval-card-demo.png" width="620" alt="Freigabe-Karte in AI Tresor: Claude Code fragt den Zugang Demo Payment API an, um die letzten 3 Bestellungen abzurufen. Knöpfe: Approve once, Deny."></p>
+<p align="center"><sub>Die Freigabe-Karte in der AI-Tresor-App (eingebaute Demo, erfundener Zugang, englische Oberfläche).</sub></p>
+
 `ai-tresor-mcp` ist der quelloffene MCP-Server, der KI-Programme wie Claude,
 Cursor, Codex, ChatGPT Desktop und VS Code mit der Desktop-App
 [AI Tresor](https://ai-tresor.com) auf Ihrem Rechner verbindet.

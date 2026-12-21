@@ -9,7 +9,10 @@
 
 Credential access for AI agents with human approval. The agent never sees a password.
 
-[Deutsch](README.de.md) · [Website](https://ai-tresor.com/en/mcp) · [Security](SECURITY.md) · [Threat model](docs/THREAT_MODEL.md) · [Architecture](docs/ARCHITECTURE.md) · [Roadmap](ROADMAP.md) · [Demo video (German)](https://youtu.be/wsrAK5Z9c_M)
+[Deutsch](README.de.md) · [Website](https://ai-tresor.com/en/mcp) · [Security](SECURITY.md) · [Threat model](docs/THREAT_MODEL.md) · [Architecture](docs/ARCHITECTURE.md) · [Roadmap](ROADMAP.md) · [Video (English)](https://youtu.be/DByOOKbQxTU) · [Demo video (German)](https://youtu.be/wsrAK5Z9c_M)
+
+<p align="center"><img src="assets/approval-card-demo.png" width="620" alt="AI Tresor approval card: Claude Code asks for the credential Demo Payment API to fetch the last 3 orders. Buttons: Approve once, Deny."></p>
+<p align="center"><sub>The approval card in the AI Tresor app (built-in demo, made-up credential).</sub></p>
 
 `ai-tresor-mcp` is the open-source MCP server that connects AI clients such as
 Claude, Cursor, Codex, ChatGPT desktop and VS Code to the
